@@ -10,6 +10,7 @@
   {"name": "Arches and Moab, Utah", "lat": 38.65, "lon": -109.57, "continent": "North America", "country": "United States", "note": "Red rock and snow.", "list": ["Utah: Arches", "Utah: Moab"]},
   {"name": "Denver, Colorado", "lat": 39.74, "lon": -104.99, "continent": "North America", "country": "United States"},
   {"name": "San Antonio and Austin, Texas", "lat": 29.9, "lon": -98.1, "continent": "North America", "country": "United States", "note": "The Alamo, then Austin.", "list": ["Texas: San Antonio", "Texas: Austin"]},
+  {"name": "Cabo San Lucas, Mexico", "lat": 22.89, "lon": -109.92, "continent": "North America", "country": "Mexico"},
   {"name": "Chicago, Illinois", "lat": 41.88, "lon": -87.63, "continent": "North America", "country": "United States"},
   {"name": "Cleveland, Ohio", "lat": 41.5, "lon": -81.69, "continent": "North America", "country": "United States"},
   {"name": "Indiana and Louisville, Kentucky", "lat": 39.0, "lon": -86.0, "continent": "North America", "country": "United States", "list": ["Indiana", "Kentucky: Louisville"]},
